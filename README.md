@@ -5,7 +5,7 @@ Welcome to the Readme for my portfolio server. This is the REST API platform for
 Please note the admin front-end is very much in an MVP state - whilst fully functional and fully validated in the various controllers, front-end form validation is spotty and by no means complete.  Whilst roles are included in the data models they are not yet active; the styling is rudimentary, it is not html5 compliant and page responsiveness has not been refined. This means that whilst this project could easily be scaled to support multiple users, and could certainly provide a platform for more than one similar site even in its current state, it is not yet ready to provide access to third parties.
 
 ## Live Platform
-You can view the live server [here](https://server.rowlandnet.online).
+You can view the live server [here](https://server.johnhall.uk).
 
 ## Features
 - Smart and comprehensive data structure.
@@ -20,7 +20,7 @@ You can view the live server [here](https://server.rowlandnet.online).
 - JavaScript (ES6+)
 - Node.js (Express, Multer)
 - PostgreSQL (pg, Prisma)
-- Currently hosted on shared hosting by NameCheap
+- Hosted on my own Ubuntu VPS in Docker behind Nginx, with Cloudflare DNS/SSL, automated nightly backups and weekly updates (see [vps-config](https://github.com/rowlandcoping/vps-config))
 
 ## Local Installation Instructions
 
@@ -67,4 +67,4 @@ The great thing about using Node.js is how easy it is to set up and implement.
     - `SESSION_SECRET=yourSecretKey` (you should generate this yourself, it's for managing secure sessions)
 11) You will need to create your first user manually, I suggest using postman for this. When you create this user take note of the UUID that is echoed back - this needs to be entered into the environment variables of your client so that it can pull in your projects and profile.
 
-If you are interested in using the node server as a back-end for your own portfolio please [contact me](https://rowlandnet.online/profile/contact), I'm always happy to help (although I'll need to do a bunch of work to make it ready for such things!)
+If you are interested in using the node server as a back-end for your own portfolio please [contact me](https://johnhall.uk/profile/contact), I'm always happy to help (although I'll need to do a bunch of work to make it ready for such things!)
